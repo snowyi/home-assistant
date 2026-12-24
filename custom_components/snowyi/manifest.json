@@ -1,0 +1,12 @@
+{
+  "domain": "snowyi",
+  "name": "Snowyi",
+  "codeowners": ["@snowyi"],
+  "config_flow": true,
+  "documentation": "https://github.com/snowyi/home-assistant",
+  "integration_type": "hub",
+  "iot_class": "local_push",
+  "requirements": [],
+  "version": "1.0.0",
+  "zeroconf": ["_snowyi._tcp.local."]
+}

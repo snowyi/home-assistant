@@ -1,0 +1,179 @@
+{
+  "title": "Snowyi",
+  "entity": {
+    "button": {
+      "remote_up": {"name": "Up"},
+      "remote_down": {"name": "Down"},
+      "remote_left": {"name": "Left"},
+      "remote_right": {"name": "Right"},
+      "remote_enter": {"name": "OK"},
+      "remote_back": {"name": "Back"},
+      "remote_home": {"name": "Home"},
+      "remote_menu": {"name": "Menu"},
+      "remote_subtitles": {"name": "Subtitles"},
+      "remote_audio": {"name": "Audio track"},
+      "remote_rewind": {"name": "Rewind"},
+      "remote_forward": {"name": "Fast forward"},
+      "mute_on": {"name": "Mute"},
+      "mute_off": {"name": "Unmute"}
+    },
+    "sensor": {
+      "travel": {
+        "name": "Position state"
+      },
+      "color_temperature": {
+        "name": "Color temperature"
+      },
+      "playlist": {
+        "name": "Playlist"
+      },
+      "now_playing": {
+        "name": "Now playing"
+      },
+      "status": {
+        "name": "Driver state code"
+      },
+      "category": {
+        "name": "Snowyi device type"
+      },
+      "support": {
+        "name": "Integration status",
+        "state": {
+          "unmapped": "Recognized, no mapped capabilities"
+        }
+      },
+      "temperature": {
+        "name": "Reported temperature"
+      },
+      "humidity": {
+        "name": "Humidity"
+      },
+      "air_quality": {
+        "name": "Air quality level"
+      },
+      "illuminance": {
+        "name": "Illuminance"
+      },
+      "position": {
+        "name": "Driver reported position"
+      },
+      "mode": {
+        "name": "Target mode"
+      },
+      "fan": {
+        "name": "Target fan speed"
+      },
+      "target": {
+        "name": "Setpoint"
+      },
+      "brightness": {
+        "name": "Brightness"
+      },
+      "operating_mode": {
+        "name": "Operating state"
+      },
+      "current_speed": {
+        "name": "Current fan speed"
+      },
+      "cooling_target": {
+        "name": "Cooling setpoint"
+      },
+      "progress": {
+        "name": "Progress"
+      },
+      "power_w": {
+        "name": "Power"
+      },
+      "energy_kwh": {
+        "name": "Energy"
+      }
+    },
+    "cover": {
+      "cover": {
+        "name": "Curtain"
+      }
+    },
+    "event": {
+      "keypad_event": {
+        "name": "Keypad action"
+      }
+    },
+    "switch": {
+      "relay": {
+        "name": "Relay"
+      },
+      "power_control": {
+        "name": "Power control"
+      }
+    },
+    "light": {
+      "light": {
+        "name": "Light"
+      }
+    },
+    "binary_sensor": {
+      "power_state": {
+        "name": "Power state"
+      },
+      "motion_state": {
+        "name": "Motion state"
+      },
+      "occupancy_state": {
+        "name": "Occupancy state"
+      },
+      "leak_state": {
+        "name": "Leak state"
+      },
+      "relay_state": {
+        "name": "Relay state"
+      },
+      "contact_state": {
+        "name": "Contact"
+      }
+    },
+    "climate": {
+      "climate": {
+        "name": "Thermostat"
+      }
+    },
+    "fan": {
+      "fan_state": {
+        "name": "Fan"
+      }
+    },
+    "number": {
+      "brightness": {
+        "name": "Brightness"
+      },
+      "target": {
+        "name": "Setpoint"
+      }
+    },
+    "select": {
+      "fan": {
+        "name": "Target fan speed"
+      }
+    }
+  },
+  "config": {
+    "step": {
+      "user": {
+        "title": "Connect to Snowyi",
+        "data": {
+          "origin": "Gateway HTTPS URL",
+          "code": "Pairing code"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "Check the pairing code and gateway version",
+      "cannot_connect": "Check the URL, certificate and network"
+    },
+    "abort": {
+      "reconfigure_successful": "Gateway configuration updated",
+      "already_configured": "Already configured",
+      "wrong_gateway": "Gateway mismatch",
+      "reauth_successful": "Pairing updated"
+    }
+  }
+}

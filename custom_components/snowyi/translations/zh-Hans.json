@@ -1,0 +1,179 @@
+{
+  "title": "Snowyi",
+  "entity": {
+    "button": {
+      "remote_up": {"name": "上"},
+      "remote_down": {"name": "下"},
+      "remote_left": {"name": "左"},
+      "remote_right": {"name": "右"},
+      "remote_enter": {"name": "确定"},
+      "remote_back": {"name": "返回"},
+      "remote_home": {"name": "主页"},
+      "remote_menu": {"name": "菜单"},
+      "remote_subtitles": {"name": "字幕"},
+      "remote_audio": {"name": "音轨"},
+      "remote_rewind": {"name": "快退"},
+      "remote_forward": {"name": "快进"},
+      "mute_on": {"name": "静音"},
+      "mute_off": {"name": "取消静音"}
+    },
+    "sensor": {
+      "travel": {
+        "name": "位置状态"
+      },
+      "color_temperature": {
+        "name": "色温"
+      },
+      "playlist": {
+        "name": "播放列表"
+      },
+      "now_playing": {
+        "name": "正在播放"
+      },
+      "status": {
+        "name": "驱动状态码"
+      },
+      "category": {
+        "name": "Snowyi 设备类型"
+      },
+      "support": {
+        "name": "适配状态",
+        "state": {
+          "unmapped": "已识别，暂无可用功能"
+        }
+      },
+      "temperature": {
+        "name": "上报温度"
+      },
+      "humidity": {
+        "name": "湿度"
+      },
+      "air_quality": {
+        "name": "空气质量等级"
+      },
+      "illuminance": {
+        "name": "照度"
+      },
+      "position": {
+        "name": "驱动上报位置"
+      },
+      "mode": {
+        "name": "设定模式"
+      },
+      "fan": {
+        "name": "设定风速"
+      },
+      "target": {
+        "name": "设定温度"
+      },
+      "brightness": {
+        "name": "亮度"
+      },
+      "operating_mode": {
+        "name": "运行状态"
+      },
+      "current_speed": {
+        "name": "当前风速"
+      },
+      "cooling_target": {
+        "name": "制冷设定值"
+      },
+      "progress": {
+        "name": "进度"
+      },
+      "power_w": {
+        "name": "功率"
+      },
+      "energy_kwh": {
+        "name": "累计电量"
+      }
+    },
+    "cover": {
+      "cover": {
+        "name": "窗帘"
+      }
+    },
+    "event": {
+      "keypad_event": {
+        "name": "面板按键"
+      }
+    },
+    "switch": {
+      "relay": {
+        "name": "继电器"
+      },
+      "power_control": {
+        "name": "电源控制"
+      }
+    },
+    "light": {
+      "light": {
+        "name": "灯光"
+      }
+    },
+    "binary_sensor": {
+      "power_state": {
+        "name": "电源状态"
+      },
+      "motion_state": {
+        "name": "移动状态"
+      },
+      "occupancy_state": {
+        "name": "占用状态"
+      },
+      "leak_state": {
+        "name": "漏水状态"
+      },
+      "relay_state": {
+        "name": "开关状态"
+      },
+      "contact_state": {
+        "name": "接点"
+      }
+    },
+    "climate": {
+      "climate": {
+        "name": "温控"
+      }
+    },
+    "fan": {
+      "fan_state": {
+        "name": "风机"
+      }
+    },
+    "number": {
+      "brightness": {
+        "name": "亮度"
+      },
+      "target": {
+        "name": "设定温度"
+      }
+    },
+    "select": {
+      "fan": {
+        "name": "设定风速"
+      }
+    }
+  },
+  "config": {
+    "step": {
+      "user": {
+        "title": "连接 Snowyi 主机",
+        "data": {
+          "origin": "主机 HTTPS 地址",
+          "code": "一次性配对码"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "配对失败，请检查配对码和主机版本",
+      "cannot_connect": "请检查地址、证书及网络"
+    },
+    "abort": {
+      "reconfigure_successful": "主机配置已更新",
+      "already_configured": "已添加主机",
+      "wrong_gateway": "主机不匹配",
+      "reauth_successful": "配对已更新"
+    }
+  }
+}
